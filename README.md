@@ -9,12 +9,6 @@ pip install -r requirements.txt
 streamlit run app.py
 ```
 
-이 워크스페이스에서는 Windows CPython 기반 가상환경 `.venv-win`에 의존성이 설치되어 있습니다.
-
-```powershell
-D:\Python\Epitech_Project\.venv-win\Scripts\python.exe -m streamlit run app.py
-```
-
 ## 환경변수
 
 `.env.example`을 참고해 `.env` 파일을 만들 수 있습니다.
